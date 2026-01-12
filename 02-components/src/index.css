@@ -1,0 +1,25 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+ color: #ffff;
+}
+html,
+body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+.card{
+  color: aqua;
+  border-radius: 10px;
+  margin: 10px;
+  background-color: blueviolet;
+  padding: 20px;
+}
+.Navbar{
+  background-color: navy;
+  padding: 10px;
+}
